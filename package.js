@@ -2,7 +2,7 @@
  * Match these with the versions in the meteor-typescript/package.js
  */
 const COMPILER_VERSION = "1.0.2";
-const TYPESCRIPT_VERSION = "6.0.2";
+const TYPESCRIPT_VERSION = "6.0.3";
 
 Package.describe({
   name: "refapp:meteor-typescript-compiler",
@@ -16,8 +16,8 @@ Package.describe({
 
 Npm.depends({
   "typescript": TYPESCRIPT_VERSION,
-  "chalk": "4.0.0",
-  "@types/node": "22.13.5",
+  "chalk": "4.1.2",
+  "@types/node": "22.20.8",
 });
 
 Package.onUse(function (api) {
